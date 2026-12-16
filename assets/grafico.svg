@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1048" viewBox="0 0 980 1048">
+  <rect width="980" height="1048" fill="#14181f"/>
+  <text x="28" y="40" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#f5f2ea">ARA 845 · Letreiros de Vídeo — folha de estilos</text>
+  <text x="28" y="64" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#9aa3b2">mesmo letreiro, seis estilos · barra = contraste na pior cena (meta 4,5:1)</text>
+  <rect x="28" y="78" width="452" height="254" rx="8" fill="#5b7a8c"/>
+  <path d="M 28 235.48 Q 163.6 205 276.6 235.48 T 480 225.32 L 480 332 L 28 332 Z" fill="#000000" opacity="0.28"/>
+  <circle cx="398.64" cy="138.96" r="22.86" fill="#f2d492" opacity="0.9"/>
+  <svg x="28" y="78" width="452" height="254" viewBox="0 0 1920 1080">
+    <rect x="96" y="882" width="575.4" height="144" rx="10" fill="#14181f" fill-opacity="0.92"/>
+  <rect x="96" y="882" width="10" height="144" fill="#e8a33d"/>
+  <text x="136" y="951.7" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="0" fill="#f5f2ea">Marina Duarte</text>
+  <text x="136" y="995.2" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="0" fill="#cccbc5">pescadora artesanal · foz do rio</text>
+  </svg>
+  <rect x="28" y="78" width="452" height="254" rx="8" fill="none" stroke="#2c333f" stroke-width="2"/>
+  <text x="28" y="356" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ea">Clássico</text>
+  <text x="146" y="356" font-family="monospace" font-size="13" fill="#9aa3b2">classico · pior cena 13.22:1 (excelente)</text>
+  <rect x="28" y="364" width="452" height="7" rx="3" fill="#2c333f"/>
+  <rect x="28" y="364" width="452.0" height="7" rx="3" fill="#7da05c"/>
+  <line x1="231.4" y1="361" x2="231.4" y2="374" stroke="#f5f2ea" stroke-width="2"/>
+  <rect x="500" y="78" width="452" height="254" rx="8" fill="#8c6a4a"/>
+  <path d="M 500 235.48 Q 635.6 205 748.6 235.48 T 952 225.32 L 952 332 L 500 332 Z" fill="#000000" opacity="0.28"/>
+  <circle cx="870.64" cy="138.96" r="22.86" fill="#f2d492" opacity="0.9"/>
+  <svg x="500" y="78" width="452" height="254" viewBox="0 0 1920 1080">
+    <line x1="126" y1="894.2" x2="210" y2="894.2" stroke="#e8a33d" stroke-width="5"/>
+  <text x="126" y="953.9" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="51.8" font-weight="600" letter-spacing="0.5" fill="#ffffff" style="paint-order:stroke" stroke="rgba(0,0,0,0.55)" stroke-width="4" stroke-linejoin="round">Marina Duarte</text>
+  <text x="126" y="995.6" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28.8" font-weight="500" letter-spacing="0.1" fill="#d5d5d7" style="paint-order:stroke" stroke="rgba(0,0,0,0.55)" stroke-width="4" stroke-linejoin="round">pescadora artesanal · foz do rio</text>
+  </svg>
+  <rect x="500" y="78" width="452" height="254" rx="8" fill="none" stroke="#2c333f" stroke-width="2"/>
+  <text x="500" y="356" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ea">Minimalista</text>
+  <text x="618" y="356" font-family="monospace" font-size="13" fill="#9aa3b2">minimalista · pior cena 1.35:1 (fraca)</text>
+  <rect x="500" y="364" width="452" height="7" rx="3" fill="#2c333f"/>
+  <rect x="500" y="364" width="61.0" height="7" rx="3" fill="#c65d4e"/>
+  <line x1="703.4" y1="361" x2="703.4" y2="374" stroke="#f5f2ea" stroke-width="2"/>
+  <rect x="28" y="392" width="452" height="254" rx="8" fill="#3d5a44"/>
+  <path d="M 28 549.48 Q 163.6 519 276.6 549.48 T 480 539.3199999999999 L 480 646 L 28 646 Z" fill="#000000" opacity="0.28"/>
+  <circle cx="398.64" cy="452.96" r="22.86" fill="#f2d492" opacity="0.9"/>
+  <svg x="28" y="392" width="452" height="254" viewBox="0 0 1920 1080">
+    <rect x="96" y="879.9" width="734.4" height="81.7" fill="#c0392b"/>
+  <rect x="96" y="961.6" width="734.4" height="64.4" fill="#101318" fill-opacity="1"/>
+  <text x="126" y="950.6" text-anchor="start" font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="55.1" font-weight="800" letter-spacing="1.1" fill="#ffffff">MARINA DUARTE</text>
+  <text x="126" y="995" text-anchor="start" font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="30.6" font-weight="500" letter-spacing="0.3" fill="#ffffff">PESCADORA ARTESANAL · FOZ DO RIO</text>
+  </svg>
+  <rect x="28" y="392" width="452" height="254" rx="8" fill="none" stroke="#2c333f" stroke-width="2"/>
+  <text x="28" y="670" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ea">Notícia</text>
+  <text x="146" y="670" font-family="monospace" font-size="13" fill="#9aa3b2">noticia · pior cena 18.61:1 (excelente)</text>
+  <rect x="28" y="678" width="452" height="7" rx="3" fill="#2c333f"/>
+  <rect x="28" y="678" width="452.0" height="7" rx="3" fill="#7da05c"/>
+  <line x1="231.4" y1="675" x2="231.4" y2="688" stroke="#f5f2ea" stroke-width="2"/>
+  <rect x="500" y="392" width="452" height="254" rx="8" fill="#2b2f3a"/>
+  <path d="M 500 549.48 Q 635.6 519 748.6 549.48 T 952 539.3199999999999 L 952 646 L 500 646 Z" fill="#000000" opacity="0.28"/>
+  <circle cx="870.64" cy="452.96" r="22.86" fill="#f2d492" opacity="0.9"/>
+  <svg x="500" y="392" width="452" height="254" viewBox="0 0 1920 1080">
+    <line x1="700" y1="875.5" x2="1220" y2="875.5" stroke="#d9c26a" stroke-width="2"/>
+  <line x1="700" y1="1020" x2="1220" y2="1020" stroke="#d9c26a" stroke-width="2"/>
+  <text x="960" y="945.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60.5" font-weight="400" letter-spacing="13.3" fill="#f7f3e8" style="paint-order:stroke" stroke="rgba(0,0,0,0.55)" stroke-width="4" stroke-linejoin="round">MARINA DUARTE</text>
+  <text x="960" y="993.9" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="33.6" font-weight="500" letter-spacing="3.7" fill="#ceccc4" style="paint-order:stroke" stroke="rgba(0,0,0,0.55)" stroke-width="4" stroke-linejoin="round">pescadora artesanal · foz do rio</text>
+  </svg>
+  <rect x="500" y="392" width="452" height="254" rx="8" fill="none" stroke="#2c333f" stroke-width="2"/>
+  <text x="500" y="670" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ea">Cinema</text>
+  <text x="618" y="670" font-family="monospace" font-size="13" fill="#9aa3b2">cinema · pior cena 1.22:1 (fraca)</text>
+  <rect x="500" y="678" width="452" height="7" rx="3" fill="#2c333f"/>
+  <rect x="500" y="678" width="55.1" height="7" rx="3" fill="#c65d4e"/>
+  <line x1="703.4" y1="675" x2="703.4" y2="688" stroke="#f5f2ea" stroke-width="2"/>
+  <rect x="28" y="706" width="452" height="254" rx="8" fill="#1c2438"/>
+  <path d="M 28 863.48 Q 163.6 833 276.6 863.48 T 480 853.3199999999999 L 480 960 L 28 960 Z" fill="#000000" opacity="0.28"/>
+  <circle cx="398.64" cy="766.96" r="22.86" fill="#f2d492" opacity="0.9"/>
+  <svg x="28" y="706" width="452" height="254" viewBox="0 0 1920 1080">
+    <rect x="96" y="882" width="579.9" height="144" rx="14" fill="#0d1220" fill-opacity="0.78" stroke="#22d3ee" stroke-width="3"/>
+  <text x="126" y="951.7" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1.6" fill="#eaf6ff">Marina Duarte</text>
+  <text x="126" y="995.2" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="0.4" fill="#c2cdd7">pescadora artesanal · foz do rio</text>
+  </svg>
+  <rect x="28" y="706" width="452" height="254" rx="8" fill="none" stroke="#2c333f" stroke-width="2"/>
+  <text x="28" y="984" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ea">Neon</text>
+  <text x="146" y="984" font-family="monospace" font-size="13" fill="#9aa3b2">neon · pior cena 9.60:1 (excelente)</text>
+  <rect x="28" y="992" width="452" height="7" rx="3" fill="#2c333f"/>
+  <rect x="28" y="992" width="433.9" height="7" rx="3" fill="#7da05c"/>
+  <line x1="231.4" y1="989" x2="231.4" y2="1002" stroke="#f5f2ea" stroke-width="2"/>
+  <rect x="500" y="706" width="452" height="254" rx="8" fill="#a89a7d"/>
+  <path d="M 500 863.48 Q 635.6 833 748.6 863.48 T 952 853.3199999999999 L 952 960 L 500 960 Z" fill="#000000" opacity="0.28"/>
+  <circle cx="870.64" cy="766.96" r="22.86" fill="#f2d492" opacity="0.9"/>
+  <svg x="500" y="706" width="452" height="254" viewBox="0 0 1920 1080">
+    <rect x="96" y="882" width="575.4" height="144" rx="2" fill="#f4efe3" fill-opacity="0.97"/>
+  <rect x="96" y="882" width="10" height="144" fill="#9a5b2e"/>
+  <line x1="136" y1="961.7" x2="208" y2="961.7" stroke="#9a5b2e" stroke-width="3"/>
+  <text x="136" y="951.7" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="0" fill="#23201a">Marina Duarte</text>
+  <text x="136" y="995.2" text-anchor="start" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="0" fill="#23201a">pescadora artesanal · foz do rio</text>
+  </svg>
+  <rect x="500" y="706" width="452" height="254" rx="8" fill="none" stroke="#2c333f" stroke-width="2"/>
+  <text x="500" y="984" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ea">Editorial</text>
+  <text x="618" y="984" font-family="monospace" font-size="13" fill="#9aa3b2">editorial · pior cena 13.41:1 (excelente)</text>
+  <rect x="500" y="992" width="452" height="7" rx="3" fill="#2c333f"/>
+  <rect x="500" y="992" width="452.0" height="7" rx="3" fill="#7da05c"/>
+  <line x1="703.4" y1="989" x2="703.4" y2="1002" stroke="#f5f2ea" stroke-width="2"/>
+</svg>
