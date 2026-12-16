@@ -1,0 +1,10 @@
+{
+  "titulo": "Rio de papel — documentário",
+  "resolucao": "1080p",
+  "letreiros": [
+    { "nome": "Marina Duarte", "cargo": "pescadora artesanal · foz do rio", "estilo": "classico" },
+    { "nome": "Seu Orlando", "cargo": "barqueiro há 47 anos", "estilo": "editorial" },
+    { "nome": "Lia Prado", "cargo": "bióloga · projeto Margens Vivas", "estilo": "minimalista" },
+    { "nome": "Capítulo 3", "cargo": "a cheia de 1983", "estilo": "cinema" }
+  ]
+}
