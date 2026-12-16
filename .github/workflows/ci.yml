@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara845
+          ./bin/ara845 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara845 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara845 grafico > /tmp/ara845-grafico.svg
+          diff assets/grafico.svg /tmp/ara845-grafico.svg
+      - name: Letreiros do exemplo
+        run: |
+          ./bin/ara845 letreiro exemplo/letreiros-demo.json
+          ./bin/ara845 letreiro exemplo/letreiros-demo.json --svg /tmp/ara845-letreiros
+          ls /tmp/ara845-letreiros
